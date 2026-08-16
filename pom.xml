@@ -5,7 +5,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>2.7.18</version>
+		<version>3.5.14</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>org.aalku.joatse.target</groupId>
@@ -14,9 +14,12 @@
 	<name>joatse-target</name>
 	<description>Tunnel Target</description>
 	<properties>
-		<java.version>8</java.version>
+		<java.version>21</java.version>
 		<tomcat.version>9.0.111</tomcat.version>
-	</properties>
+	  <maven.compiler.release>21</maven.compiler.release>
+  <maven.compiler.source>21</maven.compiler.source>
+  <maven.compiler.target>21</maven.compiler.target>
+</properties>
 	
 	<dependencies>
 		<dependency>
@@ -146,7 +149,7 @@
 						<groupId>org.apache.maven.plugins</groupId>
 						<artifactId>maven-compiler-plugin</artifactId>
 						<configuration>
-							<release>8</release>
+							<release>21</release>
 						</configuration>
 					</plugin>
 				</plugins>
